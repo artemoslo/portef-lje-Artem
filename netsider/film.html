@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags and Google Fonts import -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Film</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation bar (same on all pages) -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <a href="index.html">Artem Shulin</a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="portfolio.html">Portfolio</a>
+            <a href="film.html" class="active">Film</a>
+        </nav>
+
+        <a href="index.html" class="nav-logo">
+            <div class="logo-circle-large">
+                <img src="../content/logo.svg" alt="Logo" class="svg-logo">
+            </div>
+        </a>
+
+        <div class="nav-contact">
+            <a href="contact.html">Contact me</a>
+        </div>
+    </header>
+
+    <!-- Main video player section -->
+    <main style="max-width: 1100px; margin: 40px auto; padding: 20px;">
+        <h1 style="text-align: center; font-size: 28px; margin-bottom: 30px; color: #072233;">Artem Shulin Film</h1>
+        <!-- Video player with native browser controls (play, pause, volume, fullscreen) -->
+        <video width="100%" controls style="border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.1);">
+            <source src="../content/film/Artem Shulin Film.mp4" type="video/mp4">
+            <!-- Fallback message if video format not supported -->
+            Din nettleser støtter ikke video-elementet.
+        </video>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags and Google Fonts -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact me</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation bar (same on all pages) -->
+    <header class="navbar">
+        <div class="nav-brand">
+            <a href="index.html">Artem Shulin</a>
+        </div>
+
+        <nav class="nav-links">
+            <a href="portfolio.html">Portfolio</a>
+            <a href="film.html">Film</a>
+        </nav>
+
+        <a href="index.html" class="nav-logo">
+            <div class="logo-circle-large">
+                <img src="../content/logo.svg" alt="Logo" class="svg-logo">
+            </div>
+        </a>
+
+        <div class="nav-contact">
+            <a href="contact.html" class="active">Contact me</a>
+        </div>
+    </header>
+
+    <!-- Main contact section with title and cards -->
+    <main class="contact-container">
+        <section class="contact-section">
+            <h1 class="contact-title">Kontakt meg</h1>
+            
+            <p class="contact-intro">Hvis du har spørsmål eller vil snakke med meg, kan du kontakte meg gjennom en av kanalene nedenfor. Jeg svarer så raskt som mulig!</p>
+
+            <!-- Three contact cards: email, phone, GitHub -->
+            <div class="contact-grid">
+                <!-- Email card with mailto link -->
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h2>E-post</h2>
+                    <p><a href="mailto:arsha049@osloskolen.no" class="contact-link">arsha049@osloskolen.no</a></p>
+                </div>
+
+                <!-- Phone card with tel link -->
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h2>Telefon</h2>
+                    <p><a href="tel:+4796830585" class="contact-link">+47 96 83 05 85</a></p>
+                </div>
+
+                <!-- GitHub card with external link -->
+                <div class="contact-card">
+                    <div class="contact-icon">💻</div>
+                    <h2>GitHub</h2>
+                    <p><a href="https://github.com/artemoslo" class="contact-link" target="_blank">artemoslo</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

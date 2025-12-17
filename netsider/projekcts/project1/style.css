@@ -1,0 +1,254 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: #94BEE6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.navbar h1 {
+  margin: 0;
+  color: #000000;
+  font-size: 24px;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #000000;
+}
+
+.container {
+  display: flex;
+  justify-content: center;   
+  align-items: flex-start;   
+margin: 40px auto;
+  max-width: 1200px;
+  padding: 20px;
+}
+
+.container img {
+  max-width: 200px;  
+  height: auto;
+  margin: auto;
+}
+
+.hero {
+  height: 90vh;
+  background: url("img/inaction2.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+
+.cta-button {
+  background: darkblue;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.cta-button:hover {
+  background: navy;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 30px;
+  padding: 20px;
+  max-width: 1600px;
+  margin: 40px auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+.video-container {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.video-container video {
+  width: 80%;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+.omosstekst {
+  max-width: 700px;
+  padding: 30px;
+  background-color: hvit;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  color: #222;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 auto;
+  background-color: #94BEE6;
+}
+
+.omosstekst h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.omosstekst p {
+  margin-bottom: 15px;
+}
+
+.omosstekst .kilde {
+  font-size: 14px;
+  font-style: italic;
+  text-align: right;
+}
+.logoomoss {
+    margin: auto;
+    text-align: center;
+}
+.footer {
+  background-color: #94BEE6;  
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  color: #000000;
+  font-size: 16px;
+}
+
+.footer a {
+  color: #94BEE6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+.blimedidag {
+    margin: auto;
+    text-align: center;
+}
+.info-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 40px auto;
+  max-width: 1200px;
+  gap: 20px;
+}
+
+.side-text {
+  flex: 1;
+  background: #94BEE6;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+}
+
+.center-image {
+  flex: 8;
+  display: flex;
+  justify-content: center;
+}
+
+.center-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.bottom-text {
+  max-width: 1200px;
+  margin: 30px auto;
+  background: #94BEE6;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+.map-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #94BEE6;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.map-section h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  color: #000000;
+}
+h1, h2, h3 {
+  font-weight: bold;
+   font-family: "Century Gothic", sans-serif;
+}
+
+p {
+  font-weight: normal;
+  font-size: 18px;
+  line-height: 1.6;
+ font-family: "Century Gothic", sans-serif;
+}

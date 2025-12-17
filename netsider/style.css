@@ -1,0 +1,482 @@
+/* Reset default browser margins and padding, set light gray background and font */
+body {
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar: light blue background, flex layout to arrange items horizontally */
+.navbar {
+    width: 100%;
+    height: 60px;
+    background: #50c2ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+/* Brand text and contact link styling - bold Inknut Antiqua font */
+.nav-brand a,
+.nav-contact a {
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+    font-family: "Inknut Antiqua", serif;
+}
+
+/* Navigation links container - spreads items evenly in center of navbar */
+.nav-links {
+    display: flex;
+    font-size: 18px;
+    align-items: center;
+    flex-grow: 1;
+    justify-content: space-around;
+    margin: 0 100px;
+}
+
+/* Individual navigation link styling - black bold text */
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: "Inknut Antiqua", serif;
+}
+
+/* Logo positioned in center of navbar */
+.nav-logo {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -20%);
+    z-index: 10;
+}
+
+/* Large circular container for logo in navbar - 125px circle */
+.logo-circle-large {
+    width: 125px;
+    height: 125px;
+    background: #50c2ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Main page container - full width and height below navbar, centered items layout */
+.container {
+    width: 100%;
+    height: calc(100vh - 60px);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* Left and right sections - flex columns for stacking elements vertically */
+.left-section,
+.right-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Photo container - holds profile image (500x650px with rounded corners) */
+.photo-box {
+    width: 500px;
+    height: 650px;
+    background: #d9d9d9;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #555;
+    overflow: hidden;
+}
+
+/* Profile photo - fills entire photo-box container */
+.profile-photo {
+    width: 100%;
+    height: 100%;
+}
+
+/* Logo circle on home page - 250px circular container for SVG logo */
+.logo-circle {
+    width: 250px;
+    height: 250px;
+    background: #50c2ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Name styling - light blue background box with padding */
+.name-box {
+    padding: 10px 20px;
+    background: #50c2ff;
+    border-radius: 6px;
+    color: #333;
+}
+
+.about-box {
+    width: 280px;
+    padding: 25px 20px;
+    background: #50c2ff;
+    border-radius: 8px;
+    text-align: center;
+    color: #333;
+}
+
+/* Button styling - light blue background with hover animation (lifts up when hovered) */
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background: #50c2ff;
+    color: #073b58;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+    transition: transform .18s cubic-bezier(.2,.9,.3,1), box-shadow .18s, background .18s;
+    user-select: none;      /* Disable text selection */
+}
+
+/* Button hover effect - moves up slightly and increases shadow */
+.btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.12);
+    background: #50c2ff;
+}
+
+/* Button active state - scales down slightly when clicked */
+.btn:active {
+    transform: translateY(0) scale(0.99);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+/* Button focus outline - dark outline for accessibility when tabbing */
+.btn:focus {
+    outline: 3px solid rgba(0,0,0,0.12);
+    outline-offset: 2px;
+}
+
+/* SVG logo positioning - fills entire parent circle, covers all space */
+.svg-logo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.about-box {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Gallery grid layout - responsive columns that adapt to screen size (auto-fit) */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));    /*  as many columns as will fit */
+  gap: 50px;
+  padding: 60px;
+  max-width: 1600px;
+  margin: 40px auto;
+}
+
+/* Portfolio introduction section - centered blue box with large text and shadow */ 
+.portfolio-intro {
+    max-width: 1000px;
+    margin: 80px auto 24px; /* push a bit lower */
+    padding: 26px 32px;
+    background: #7dd1ff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.07);
+    color: #0b1720;
+    font-size: 20px;
+    line-height: 1.9;
+    text-align: center; /* center the text */
+}
+
+/* Portfolio intro paragraph - removes default margins */
+.portfolio-intro p {
+  margin: 0 0 20px 0;
+}
+
+/* Inline call-to-action link - bright blue button styled as link within text */
+.inline-cta {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #00a6ff;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: transform .16s ease, box-shadow .16s ease, background .16s;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* Inline CTA hover effect - lifts up with larger shadow */
+.inline-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 32px rgba(0,0,0,0.15);
+}
+
+/* Inline CTA active state - slightly scales down on click */
+.inline-cta:active {
+    transform: translateY(0) scale(0.995);
+}
+
+@media (max-width: 700px) {
+    .portfolio-intro { padding: 16px; font-size: 16px; text-align: left; }
+    .inline-cta { padding: 8px 14px; }
+}
+
+/* Gallery images - 500px height, fills width with rounded corners */
+.gallery img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+/* Gallery image hover effect - slightly zooms in for interactivity */
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact page styles */
+.contact-container {
+  width: 100%;
+  min-height: calc(100vh - 60px);
+  background: linear-gradient(135deg, #f8f8f8 0%, #e3f2fd 100%);
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* Contact section wrapper - max width container for content */
+.contact-section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Contact page title - large dark text centered at top */
+.contact-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #072233;
+  margin-bottom: 16px;
+  font-family: "Inknut Antiqua", serif;
+}
+
+/* Contact intro paragraph - centered explanation text */
+.contact-intro {
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* Contact cards grid - responsive layout with 3 columns that stack on mobile */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* Individual contact card - white box with shadow and hover lift effect */
+.contact-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Contact card hover - lifts up and increases shadow for interactive feel */
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+/* Emoji icon in contact card - large 48px size */
+.contact-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+/* Contact card heading - bold dark text using serif font */
+.contact-card h2 {
+  font-size: 22px;
+  color: #072233;
+  margin: 0 0 12px 0;
+  font-family: "Inknut Antiqua", serif;
+}
+
+/* Contact card paragraph - removes default margins */
+.contact-card p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* Contact link styling - bright blue with smooth color transition on hover */
+.contact-link {
+  color: #00a6ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  word-break: break-word;
+}
+
+/* Contact link hover - darker blue with underline for visual feedback */
+.contact-link:hover {
+  color: #0080cc;
+  text-decoration: underline;
+}
+
+/* Apply all styles inside these brackets only if the screen width is less than or equal to 700px */
+@media (max-width: 700px) {
+  .contact-title { font-size: 28px; }
+  .contact-intro { font-size: 16px; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-card { padding: 24px 16px; }
+  .contact-icon { font-size: 40px; }
+  .contact-card h2 { font-size: 20px; }
+}
+
+/* Active navigation link styling: black underline */
+.navbar a.active {
+  color: #000;
+  font-weight: 900;
+  transition: color .18s ease;
+}
+.navbar a.active::after {
+  content: "";
+  display: block;
+  height: 4px;
+  width: 100%;
+  background: #000;
+  margin-top: 6px;
+  border-radius: 3px;
+}
+
+  /* Project showcase section - container for project presentation */
+  .project-showcase {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px 32px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+
+  /* Project showcase heading - large title for project */
+  .project-showcase h2 {
+    font-size: 32px;
+    color: #072233;
+    text-align: center;
+    margin: 0 0 40px 0;
+    font-family: "Inknut Antiqua", serif;
+  }
+
+  /* Project content layout - flex container for image and description side by side */
+  .project-content {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+  }
+
+  /* Project image link - clickable image container with hover effect */
+  .project-image-link {
+    flex: 0 0 45%;
+    display: block;
+    text-decoration: none;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+  }
+
+  /* Project image hover effect - scales up image on hover for interactivity */
+  .project-image-link:hover {
+    transform: scale(1.05);
+  }
+
+  /* Project image styling - fills container responsively */
+  .project-image-link img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* Project description container - text content area */
+  .project-description {
+    flex: 1;
+    padding: 10px;
+  }
+
+  /* Project description heading - medium sized title for section */
+  .project-description h3 {
+    font-size: 24px;
+    color: #072233;
+    margin: 0 0 16px 0;
+    font-family: "Inknut Antiqua", serif;
+  }
+
+  /* Project description paragraph - regular text with spacing */
+  .project-description p {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.8;
+    margin: 0 0 12px 0;
+  }
+
+  /* Project description bold text - highlights technology and content */
+  .project-description strong {
+    color: #00a6ff;
+    font-weight: 700;
+  }
+
+  /* Responsive design for mobile devices - stack layout vertically */
+  @media (max-width: 768px) {
+    .project-showcase {
+      padding: 20px 16px;
+    }  
+    .project-showcase h2 {
+      font-size: 24px;
+      margin-bottom: 24px;
+    }  
+    .project-content {
+      flex-direction: column;
+      gap: 24px;
+    } 
+    .project-image-link {
+      flex: 0 0 auto;
+    }  
+    .project-description h3 {
+      font-size: 20px;
+    }
+    .project-description p {
+      font-size: 14px;
+    }
+  }
